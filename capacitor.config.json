@@ -1,0 +1,8 @@
+{
+  "appId": "com.burmanbox.app",
+  "appName": "BURMAN BOX",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
